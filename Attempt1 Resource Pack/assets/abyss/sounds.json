@@ -1,0 +1,26 @@
+{
+    "portal.open":{
+        "sounds": [
+            {
+                "name": "abyss:glass_breaking1",
+                "pitch": 0.1
+            },
+            {
+                "name": "abyss:glass_breaking2",
+                "pitch": 0.2
+             },
+            {
+                "name": "abyss:glass_breaking3",
+                "pitch": 0.1
+            },
+            {
+                "name": "abyss:glass_breaking4",
+                "pitch": 0.1
+            },
+            {
+                "name": "abyss:glass_breaking5",
+                "pitch": 0.1
+            }
+        ]
+    }
+}
