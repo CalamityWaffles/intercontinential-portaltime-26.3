@@ -17,4 +17,4 @@ It currently has:
       custom mobs with new attacks! 
       MAYBE EVEN A BOSS OR STRUCTURE MAYBE!?!?!?!?!
 Notes: If you don't know what I'm talking about this isn't for you, but thanks for stopping in anyway :)
-Sora, if you're reading this, just give me you're github username and I'll add you as a collaborator or just fork it or something and I'll add it to the main branch if you txt me. 
+Sora, if you're reading this, just give me your github username and I'll add you as a collaborator or just fork it or something and I'll add it to the main branch if you txt me. 
